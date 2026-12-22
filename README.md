@@ -1,22 +1,107 @@
-<h1 align="center">Hi 👋, I'm ABHISHEK GAWADE</h1>
-<h3 align="center">A passionate Fullstack Developer from India</h3>
+## Learning log
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gawadeabhishek&label=Profile%20views&color=0e75b6&style=flat" alt="gawadeabhishek" /> </p>
-
-- 💬 Ask me about **Frontend**
-
-- 📫 How to reach me **abhishekgawade9572@gmail.com**
-
-- 📄 Know about my experiences [https://github.com/gawadeabhishek](https://github.com/gawadeabhishek)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/abhishek-gawade-311615279/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/abhishek-gawade-311615279/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gawadeabhishek"><img src="https://www.gitskins.com/api/section/hero?username=gawadeabhishek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133515536%3Fv%3D4" alt="gawadeabhishek hero visual" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**ABHISHEK GAWADE** · Frontend or full-stack engineer
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gawadeabhishek&show_icons=true&locale=en&layout=compact" alt="gawadeabhishek" /></p>
+## Currently learning
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gawadeabhishek&show_icons=true&locale=en" alt="gawadeabhishek" /></p>
+> At the end of the day, everyone can boast about their skills
+
+**Learning next**
+
+- Python
+- JavaScript
+- CSS
+
+👥 **0** followers · **0** following
+
+## Tools I’m practicing
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=gawadeabhishek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133515536%3Fv%3D4" alt="gawadeabhishek stack visual" />
+</p>
+
+## Projects in progress
+
+<details>
+<summary><b>Weather-App</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/gawadeabhishek/Weather-App)
+</details>
+
+<details>
+<summary><b>gawadeabhishek</b> · open source</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/gawadeabhishek/gawadeabhishek)
+</details>
+
+<details>
+<summary><b>Four-Box-Try-Game</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/gawadeabhishek/Four-Box-Try-Game)
+</details>
+
+<details>
+<summary><b>Calculator-app</b> · HTML</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/gawadeabhishek/Calculator-app)
+</details>
+
+<details>
+<summary><b>studio</b> · HTML</summary>
+
+apna studio<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/gawadeabhishek/studio)
+</details>
+
+<details>
+<summary><b>CampusIQ</b> · Python</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/gawadeabhishek/CampusIQ)
+</details>
+
+## Progress so far
+
+- **Current streak:** 0 days
+- **Longest streak:** 2 days
+- **Active days:** 2 days
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=gawadeabhishek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133515536%3Fv%3D4" alt="gawadeabhishek stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=gawadeabhishek&theme=zen" alt="gawadeabhishek contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=gawadeabhishek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133515536%3Fv%3D4" alt="gawadeabhishek social visual" />
+</p>
+
+<a href="https://github.com/gawadeabhishek">GitHub</a>
+
+<p align="center"><sub>ABHISHEK GAWADE · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gawadeabhishek">GitSkins</a></sub></p>
